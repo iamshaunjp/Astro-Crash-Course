@@ -1,10 +1,25 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro'
+
+// const user = { name: 'Mario', email: 'mario@bookbites.com' }
+
+const getUser = () => {
+	return Math.random() < 0.5 ? null : {
+		name: 'mario',
+		email: 'mario@bookbites.com'
+	}
+}
+
+let user = getUser()
+
 ---
 
 <BaseLayout>
 	<div class="content">
-		<h2>Welcome</h2>
+		{user && (
+			<h2>Welcome, {user.name}</h2>
+			<p>Logged in as {user.email}</p>
+		)}
 		<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos, quas!</p>
 		<a href="/books">Take a look at my reviews</a>
 	</div>
