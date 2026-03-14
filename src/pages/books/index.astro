@@ -1,13 +1,9 @@
 ---
+import { getCollection } from 'astro:content'
 import BookCard from '../../components/BookCard.astro'
 import BaseLayout from '../../layouts/BaseLayout.astro'
 
-const books = [
-	{ title: 'The Name of The Wind', author: 'Patrick Rothfuss', hello: 1 },
-	{ title: 'The Final Empire', author: 'Brandon Sanderson' },
-	{ title: 'The Blade Itself', author: 'Joe Abercrombie' },
-	{ title: 'The Will of the Many', author: 'James Islington' },
-]
+const books = await getCollection('books')
 ---
 
 <BaseLayout>
