@@ -13,6 +13,11 @@
   },
   "dependencies": {
     "@astrojs/netlify": "^7.0.2",
-    "astro": "^6.0.4"
+    "@astrojs/react": "^5.0.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "astro": "^6.0.4",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
   }
 }
